@@ -1,0 +1,27 @@
+=====================================================================================
+SCIENTIFIC ANALYSIS SUMMARY
+=====================================================================================
+Reference energies:
+  CO gas energy (0 K): -14.9574 eV
+  Clean slab energy (0 K): -788.9872 eV
+  0 K adsorption energy: -0.2387 eV
+
+T (K)     Epot (eV/atom)      E_ads(T) (eV)            D (A^2/ps)          
+300       -6.5771             -0.2096                  8.3447e+00          
+400       -6.5676             -0.1906                  3.3890e+00          
+500       -6.5603             -0.1760                  1.3990e+01          
+600       -6.5447             -0.1447                  1.2723e+01          
+700       -6.5350             -0.1253                  -6.6900e+00         
+
+Arrhenius fit (D = D0 exp(-Ea/kBT)): Ea = 0.0099 +/- 0.0333 eV
+
+Notes:
+  - E_ads(T) = E_ads(0 K) + thermal correction, where the correction is the
+    fraction of the adsorbed-system thermal energy increase assigned to CO.
+  - This is an approximation; rigorous finite-T adsorption energies require
+    separate clean-slab finite-T MD or free-energy calculations.
+  - Diffusion coefficients are from 10 ps trajectories; CO is largely trapped,
+    so D values are effective mobilities and the Arrhenius fit is illustrative.
+  - Literature: CO/SnO2(110) DFT adsorption energies ~ -0.2 to -0.8 eV;
+    surface diffusion barriers on oxides are typically 0.1-0.5 eV.
+=====================================================================================

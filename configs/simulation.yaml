@@ -1,0 +1,24 @@
+# Settings shared by the supplied SnO2(110) production workflows.
+lattice:
+  a_A: 4.737
+  c_A: 3.186
+  oxygen_internal_coordinate: 0.307
+surface:
+  miller_index: [1, 1, 0]
+  supercell: [2, 2, 5]
+  vacuum_A: 15.0
+relaxation:
+  optimizer: BFGS
+  fmax_eV_per_A: 0.05
+  maximum_steps: 200
+md:
+  ensemble: Langevin NVT
+  temperatures_K: [300, 400, 500, 600, 700]
+  timestep_fs: 1.0
+  total_steps: 10000
+  total_time_ps: 10.0
+  friction_fs^-1: 0.01
+  energy_interval_steps: 50
+  trajectory_interval_steps: 100
+  averaging_region: second_half
+  random_seed: null  # Not recorded in the legacy production outputs; set explicitly for new runs.

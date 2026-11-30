@@ -1,0 +1,13 @@
+pair,temperature_K,E_coads_eV,E_int_eV,source
+CO + CO2,0,-0.8109774589538574,-0.19697745895385738,data/provenance/coads_CO2_finite_T.json
+CO + CO2,300,-0.7362381916235017,-0.2179381916235017,data/provenance/coads_CO2_finite_T.json
+CO + CO2,400,-0.6763061580091425,-0.19160615800914255,data/provenance/coads_CO2_finite_T.json
+CO + CO2,500,-0.6408240204990489,-0.19302402049904888,data/provenance/coads_CO2_finite_T.json
+CO + CO2,600,-0.594733294874136,-0.20393329487413595,data/provenance/coads_CO2_finite_T.json
+CO + CO2,700,-0.5251428538029722,-0.16774285380297224,data/provenance/coads_CO2_finite_T.json
+CO + H2O,0,-1.3569846153259277,-0.7407846153259279,data/provenance/coads_H2O_finite_T.json
+CO + H2O,300,-1.3007786864101307,-0.7539786864101308,data/provenance/coads_H2O_finite_T.json
+CO + H2O,400,-1.252012526634894,-0.7479125266348942,data/provenance/coads_H2O_finite_T.json
+CO + H2O,500,-1.2046982887947935,-0.7367982887947935,data/provenance/coads_H2O_finite_T.json
+CO + H2O,600,-1.143635442941495,-0.726635442941495,data/provenance/coads_H2O_finite_T.json
+CO + H2O,700,-1.0948426322181604,-0.7195426322181604,data/provenance/coads_H2O_finite_T.json

@@ -1,0 +1,5 @@
+pair,best_single_orientation,best_single_E_ads_eV,best_coads_orientation,E_coads_eV,E_int_site_eV,E_int_global_eV,E_int_matched_orientation_eV,E_ads_CO_on_X_eV,source
+CO + HCl,horizontal_y,-2.1160082817077637,horizontal_y,-2.5709710121154785,0.023897171020507812,0.01648888931274417,0.023897171020507812,-0.45496273040771484,data/provenance/unified_fire_gas_coadsorption.json
+CO + HF,horizontal_y,-2.248965263366699,horizontal_y,-3.6888084411621094,-0.9609832763671875,-0.8872485397338865,-0.9609832763671875,-1.4398431777954102,data/provenance/unified_fire_gas_coadsorption.json
+CO + HCN,horizontal_x,-0.6850376129150391,horizontal_x,-1.1181602478027344,0.045737266540527344,-0.12620034637451172,0.045737266540527344,-0.4331226348876953,data/provenance/unified_fire_gas_coadsorption.json
+CO + NO,horizontal_y,-0.011883735656738281,O_down,-0.47066593170166016,0.02007770538330078,0.4999939697265625,0.008966445922851562,-0.4587821960449219,data/provenance/unified_fire_gas_coadsorption.json

@@ -1,0 +1,5 @@
+species_A,species_B,E_int_eV,manuscript_source_status,matching_raw_value_eV,raw_source,structure_file,note
+CO,O2,-0.94,static 0 K,-0.9394493103,data/provenance/coverage_coadsorption_results.json,structures/relaxed/coverage_coadsorption/coads_CO_plus_O2.cif,Raw static result supports the manuscript value
+CO,CO2,-0.17,manuscript transcription,-0.1677428538,data/provenance/coads_CO2_finite_T.json,structures/relaxed/coverage_coadsorption/coads_CO_plus_CO2.cif,Matches 700 K finite-T checkpoint; static 0 K legacy interaction is +0.01994 eV in one workflow and -0.19698 eV in another
+CO,H2O,-0.72,manuscript transcription,-0.7195426322,data/provenance/coads_H2O_finite_T.json,structures/relaxed/coverage_coadsorption/coads_CO_plus_H2O.cif,Matches 700 K finite-T checkpoint; corresponding finite-T 0 K value is -0.74078 eV
+CO,HF,-0.96,static 0 K unified sites,-0.9609832764,data/provenance/unified_fire_gas_coadsorption.json,structures/relaxed/coverage_coadsorption/coads_CO_HF_unified.cif,Raw unified-site result supports the manuscript value

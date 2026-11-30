@@ -1,0 +1,4 @@
+filename,trajectory_frame,simulation_time_fs
+a_initial.cif,0,0.0
+b_OCO_intermediate.cif,5,500.0
+c_final.cif,100,10000.0

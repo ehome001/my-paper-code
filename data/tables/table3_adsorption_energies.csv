@@ -1,0 +1,16 @@
+surface,stoichiometry,adsorbate,site,E_ads_eV,structure_file,raw_crosscheck
+(001),stoichiometric,CO,Sn,-0.47,,No matching production file located
+(100),stoichiometric,CO,Sn,-0.11,,No matching production file located
+(101),stoichiometric,CO,Sn,-0.51,,No matching production file located
+(110),stoichiometric,CO2,bridge,-0.38,structures/relaxed/single_adsorption/CO2_110_legacy.cif,Legacy value -0.3753 eV supports the rounded energy
+(110),stoichiometric,H2,bridge,-0.13,,Legacy molecular Ob value -0.1352 eV; do not use the dissociative best structure
+(110),stoichiometric,H2O,Sn,-1.66,structures/relaxed/single_adsorption/H2O_110_legacy.cif,"Linked legacy structure gives -0.3775 eV, not the manuscript value"
+(110),stoichiometric,HCN,Sn,-0.03,structures/relaxed/single_adsorption/HCN_110_legacy.cif,"Linked legacy structure gives -0.5131 eV, not the manuscript value"
+(110),stoichiometric,HCl,bridge,-0.27,structures/relaxed/single_adsorption/HCl_110_legacy.cif,Legacy global minimum is dissociative; unified H-down value is -0.2639 eV
+(110),stoichiometric,HF,bridge,-0.56,structures/relaxed/single_adsorption/HF_110_legacy.cif,No matching final raw output located
+(110),stoichiometric,N2,Sn,0.03,structures/relaxed/single_adsorption/N2_110_legacy.cif,Legacy value is -0.0204 eV; sign and magnitude differ
+(110),stoichiometric,NO,bridge,-0.12,structures/relaxed/single_adsorption/NO_110_legacy.cif,"Linked legacy structure gives -0.4918 eV, not the manuscript value"
+(110),stoichiometric,O2,Sn,-0.22,structures/relaxed/single_adsorption/O2_110_legacy.cif,Legacy value is -0.0914 eV; manuscript raw output not located
+(110),stoichiometric,SO2,bridge,-0.94,,No SO2 production script or raw output located
+(110),oxygen_poor,CO,bridge,-0.13,,No final variant production file located
+(110),oxygen_rich,CO,bridge,-4.98,,No final variant production file located

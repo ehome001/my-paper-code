@@ -1,0 +1,9 @@
+parameter,symbol,value,unit,source,provenance
+CO adsorption energy,E_ads_CO,-0.48,eV,this work (CHGNet),Table 1
+Effective oxygen adsorption energy,E_ads_O,-0.22,eV,molecular O2 surrogate (this work),Table 1
+CO adsorption entropy,Delta_S_ads_CO,-0.9,meV/K,Campbell-Sellers correlation [25],Table 1
+O2 adsorption entropy,Delta_S_ads_O,-0.46,meV/K,Campbell-Sellers correlation [25],Table 1
+Dissociative-adsorption exponent,beta,0.5,dimensionless,dissociative Langmuir form,Table 1
+Apparent activation energy,E_a,0.65,eV,"experimental range 0.61-1.09 eV [26,27]",Table 1
+CO partial pressure,p_CO,0.0001,dimensionless,100 ppm; P0=1 atm,Table 1
+O2 partial pressure,p_O2,0.21,dimensionless,air; P0=1 atm,Table 1

@@ -1,0 +1,7 @@
+site,method,E_ads_eV,reference,final_state,structure_file
+Top (Sn5c),CHGNet,-0.464,this work,molecular CO,structures/relaxed/single_adsorption/CO_110_Sn5c.cif
+Top (Sn5c),DFT,-0.49,Wang et al. [6],molecular CO,
+Top (Sn5c),DFT,-0.51,Lu et al. [7],molecular CO,
+Bridge (O2c),CHGNet,-0.212,this work,molecular CO,structures/relaxed/single_adsorption/CO_110_O2c.cif
+Bridge (O2c),DFT,-0.16,Wang et al. [6],molecular CO,
+Bridge (O2c),DFT,-0.48,Zakaryan and Aroutiounian [28],CO2-forming final state; not a like-for-like molecular benchmark,

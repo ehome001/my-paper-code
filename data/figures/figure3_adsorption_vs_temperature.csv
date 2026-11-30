@@ -1,0 +1,26 @@
+adsorbate,temperature_K,E_ads_eV,source,thermal_factor_note
+CO,300,-0.2096,CO_scientific_analysis_summary.txt,2/n_total
+CO,400,-0.1906,CO_scientific_analysis_summary.txt,2/n_total
+CO,500,-0.176,CO_scientific_analysis_summary.txt,2/n_total
+CO,600,-0.1447,CO_scientific_analysis_summary.txt,2/n_total
+CO,700,-0.1253,CO_scientific_analysis_summary.txt,2/n_total
+CO2,300,-0.3087308996974826,data/provenance/CO2_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+CO2,400,-0.29411672837663416,data/provenance/CO2_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+CO2,500,-0.27175242357914914,data/provenance/CO2_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+CO2,600,-0.24614809055139622,data/provenance/CO2_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+CO2,700,-0.23214349652280952,data/provenance/CO2_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+H2O,300,-0.33718573220885706,data/provenance/H2O_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+H2O,400,-0.3135187932760408,data/provenance/H2O_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+H2O,500,-0.2919102800954689,data/provenance/H2O_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+H2O,600,-0.2723185237091364,data/provenance/H2O_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+H2O,700,-0.25002321394363314,data/provenance/H2O_finite_T.json,legacy script used 2/n_total; Eq. (4) requires 3/n_total
+HCN,300,-0.434967919151382,data/provenance/HCN_finite_T.json,3/n_total
+HCN,400,-0.39883641441269624,data/provenance/HCN_finite_T.json,3/n_total
+HCN,500,-0.36736959569594635,data/provenance/HCN_finite_T.json,3/n_total
+HCN,600,-0.3850061753216889,data/provenance/HCN_finite_T.json,3/n_total
+HCN,700,-0.34357115801643023,data/provenance/HCN_finite_T.json,3/n_total
+NO,300,-0.4338979908064298,data/provenance/NO_finite_T.json,2/n_total
+NO,400,-0.4081441841873468,data/provenance/NO_finite_T.json,2/n_total
+NO,500,-0.3760788113463157,data/provenance/NO_finite_T.json,2/n_total
+NO,600,-0.36671402875114956,data/provenance/NO_finite_T.json,2/n_total
+NO,700,-0.35026849484911027,data/provenance/NO_finite_T.json,2/n_total

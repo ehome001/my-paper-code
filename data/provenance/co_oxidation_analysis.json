@@ -1,0 +1,53 @@
+{
+  "e_co_gas": -14.9574,
+  "e_co2_gas": -24.029271125793457,
+  "e_oxidation_0k": -1.8819711257933776,
+  "definition": "E_bind = E(frame) - E(frame - CO2) - E_CO2(g)",
+  "results": [
+    {
+      "T": 300,
+      "reacted_fraction": 1.0,
+      "reaction_onset_ps": 0.55,
+      "height_mean": -0.681535403257982,
+      "e_bind_co2_mean": -0.33996864465566784,
+      "e_bind_co2_std": 0.08756731523631216,
+      "oco_angle_mean": 173.23821230114658
+    },
+    {
+      "T": 400,
+      "reacted_fraction": 1.0,
+      "reaction_onset_ps": 0.35000000000000003,
+      "height_mean": 0.162047227397547,
+      "e_bind_co2_mean": -0.2846204684330867,
+      "e_bind_co2_std": 0.06574653404496313,
+      "oco_angle_mean": 172.3959282417004
+    },
+    {
+      "T": 500,
+      "reacted_fraction": 1.0,
+      "reaction_onset_ps": 0.5,
+      "height_mean": -0.5223924890602938,
+      "e_bind_co2_mean": -0.22709162418658918,
+      "e_bind_co2_std": 0.08820160705315862,
+      "oco_angle_mean": 172.96851976238247
+    },
+    {
+      "T": 600,
+      "reacted_fraction": 1.0,
+      "reaction_onset_ps": 0.6,
+      "height_mean": 0.21820282777597513,
+      "e_bind_co2_mean": -0.19093678547785833,
+      "e_bind_co2_std": 0.09400879976159736,
+      "oco_angle_mean": 172.43183601814138
+    },
+    {
+      "T": 700,
+      "reacted_fraction": 1.0,
+      "reaction_onset_ps": 0.85,
+      "height_mean": 0.33759979438134297,
+      "e_bind_co2_mean": -0.1938450153057392,
+      "e_bind_co2_std": 0.07054770894058682,
+      "oco_angle_mean": 170.62519573116404
+    }
+  ]
+}

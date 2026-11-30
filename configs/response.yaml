@@ -1,0 +1,12 @@
+# Manuscript Table 1 and the discrete temperature grids used in Figures 7-8.
+# Entropies are used as tabulated; they are not refitted by the code.
+e_ads_co_eV: -0.48
+e_ads_o_eV: -0.22
+delta_s_co_eV_per_K: -0.00090
+delta_s_o_eV_per_K: -0.00046
+activation_energy_eV: 0.65
+p_o2: 0.21
+beta: 0.5
+temperature_K: [300, 400, 500, 600, 700]
+reference_CO_pressure_ppm: 100
+pressure_scan_CO_ppm: [1, 10, 100, 1000, 10000]

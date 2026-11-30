@@ -1,0 +1,5 @@
+surface,coverage_ML,n_CO,n_Sn5c,E_system_eV,E_ads_per_CO_eV,E_int_per_CO_eV,structure_file,source
+(110),0.25,1,4,-804.8607749938965,-0.4638404846191406,0.0,structures/relaxed/coverage_coadsorption/coverage_1co.cif,data/provenance/coverage_coadsorption_results.json
+(110),0.5,2,4,-820.2612724304199,-0.4534454345703125,0.010395050048828125,structures/relaxed/coverage_coadsorption/coverage_2co.cif,data/provenance/coverage_coadsorption_results.json
+(110),0.75,3,4,-835.6518230438232,-0.44666481018066406,0.017175674438476562,structures/relaxed/coverage_coadsorption/coverage_3co.cif,data/provenance/coverage_coadsorption_results.json
+(110),1.0,4,4,-851.0297241210938,-0.4401121139526367,0.023728370666503906,structures/relaxed/coverage_coadsorption/coverage_4co.cif,data/provenance/coverage_coadsorption_results.json
